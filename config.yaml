@@ -1,0 +1,42 @@
+# Todoist TUI Configuration
+# Location: ~/.config/todoist-tui/config.yaml
+
+ui:
+  # Enable Vim-style keybindings (default: true)
+  vim_mode: true
+
+  # Default view on startup (projects, upcoming, calendar, labels, inbox)
+  default_view: "inbox"
+
+  # Calendar default view (compact, expanded)
+  calendar_default_view: "compact"
+
+  # Solarized Dark theme
+  theme:
+     # Core colors
+     highlight: "#268BD2"
+     subtle: "#586E75"
+     error: "#DC322F"
+     success: "#859900"
+     warning: "#B58900"
+  
+     # Priority colors
+     priority_1: "#DC322F"
+     priority_2: "#CB4B16"
+     priority_3: "#268BD2"
+  
+     # Task colors
+     task_selected_bg: "#073642"
+     task_recurring: "#2AA198"
+  
+     # Calendar colors
+     calendar_selected_bg: "#268BD2"
+     calendar_selected_fg: "#FDF6E3"
+  
+     # Tab colors
+     tab_active_bg: "#268BD2"
+     tab_active_fg: "#FDF6E3"
+  
+     # Status bar colors
+     status_bar_bg: "#002B36"
+     status_bar_fg: "#839496"
